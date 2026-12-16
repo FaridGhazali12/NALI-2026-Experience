@@ -15,4 +15,6 @@ As a Computer Science student, this event gave me a chance to learn new things o
 
 Learning never stops. Every experience teaches us something new.
 
+Video: NALI-2026. mp4
+
 #NALI2026 #UTM #ComputerScience #Technology #AI
